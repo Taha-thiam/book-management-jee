@@ -1,16 +1,49 @@
-<%--
-  Created by IntelliJ IDEA.
-  User: TAHA
-  Date: 30/06/2026
-  Time: 19:21
-  To change this template use File | Settings | File Templates.
---%>
-<%@ page contentType="text/html;charset=UTF-8" language="java" %>
-<html>
-  <head>
-    <title>$Title$</title>
-  </head>
-  <body>
-  $END$
-  </body>
-</html>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="fas fa-book-open me-2"></i>Bibliotheque
+        </a>
+        <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+                <a class="nav-link" href="#">
+                    <i class="fas fa-book me-1"></i>Livres
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">
+                    <i class="fas fa-tags me-1"></i>Categories
+                </a>
+            </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="fas fa-users me-1"></i>Utilisateurs
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">
+                        <i class="fas fa-shield-halved me-1"></i>Roles
+                    </a>
+                </li>
+        </ul>
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <span class="nav-link text-white-50 small">
+                    <i class="fas fa-user-circle me-1"></i>
+                    <span class="badge bg-secondary ms-1">
+                        Admin
+                    </span>
+                </span>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#">
+                    <i class="fas fa-id-card me-1"></i>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-danger" href="#">
+                    <i class="fas fa-sign-out-alt me-1"></i>
+                </a>
+            </li>
+        </ul>
+    </div>
+</nav>

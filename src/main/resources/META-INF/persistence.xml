@@ -7,14 +7,14 @@
 
     <persistence-unit name="bookPU" transaction-type="RESOURCE_LOCAL">
 
-        <class>sn.iage.isi.entities.Category</class>
-        <class>sn.iage.isi.entities.Book</class>
+        <class>sn.iage.isi.bookmanagmentjee.models.Category</class>
+        <class>sn.iage.isi.bookmanagmentjee.models.Book</class>
 
         <properties>
             <!-- ===================== CONNEXION PostgreSQL ===================== -->
             <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
             <property name="jakarta.persistence.jdbc.url"
-                      value="jdbc:postgresql://localhost:5432/book_db"/>
+                      value="jdbc:postgresql://localhost:5432/book_db_jee"/>
             <property name="jakarta.persistence.jdbc.user"     value="postgres"/>
             <property name="jakarta.persistence.jdbc.password" value="passer"/>
 

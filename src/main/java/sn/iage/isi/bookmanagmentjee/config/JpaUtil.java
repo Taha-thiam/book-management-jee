@@ -1,4 +1,4 @@
-package sn.iage.isi.repositories;
+package sn.iage.isi.bookmanagmentjee.config;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;

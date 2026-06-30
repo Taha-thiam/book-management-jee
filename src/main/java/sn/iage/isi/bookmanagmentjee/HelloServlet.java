@@ -1,15 +1,18 @@
 package sn.iage.isi.bookmanagmentjee;
 
 import java.io.*;
+
 import jakarta.servlet.http.*;
 import jakarta.servlet.annotation.*;
+import sn.iage.isi.bookmanagmentjee.repositories.CategoryRepository;
 
 @WebServlet(name = "helloServlet", value = "/hello-servlet")
 public class HelloServlet extends HttpServlet {
     private String message;
 
     public void init() {
-        message = "Hello World!";
+//        message = "Hello World!";
+        CategoryRepository cr = new CategoryRepository();
     }
 
     public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
@@ -24,4 +27,5 @@ public class HelloServlet extends HttpServlet {
 
     public void destroy() {
     }
+
 }

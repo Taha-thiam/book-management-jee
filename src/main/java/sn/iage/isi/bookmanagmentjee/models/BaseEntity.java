@@ -1,4 +1,4 @@
-package sn.iage.isi.entities;
+package sn.iage.isi.bookmanagmentjee.models;
 
 import jakarta.persistence.*;
 import lombok.Getter;
