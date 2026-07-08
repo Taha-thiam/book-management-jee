@@ -8,18 +8,20 @@ import java.util.List;
 
 public class CategoryRepository {
 
-    EntityManager em = JpaUtil.getEntityManager();
 
     public List<Category> findAll() {
+        EntityManager em = JpaUtil.getEntityManager();
         return em.createQuery("SELECT c FROM Category c ORDER BY c.name", Category.class)
                 .getResultList();
     }
 
     public Category findById(int id) {
+        EntityManager em = JpaUtil.getEntityManager();
         return em.find(Category.class, id);
     }
 
     public void save(Category category) {
+        EntityManager em = JpaUtil.getEntityManager();
         try {
             em.getTransaction().begin();
             em.persist(category);
@@ -33,6 +35,7 @@ public class CategoryRepository {
     }
 
     public void update(Category category) {
+        EntityManager em = JpaUtil.getEntityManager();
         try {
             em.getTransaction().begin();
             em.merge(category);
@@ -46,6 +49,7 @@ public class CategoryRepository {
     }
 
     public void delete(int id) {
+        EntityManager em = JpaUtil.getEntityManager();
         try {
             em.getTransaction().begin();
             Category category = em.find(Category.class, id);
@@ -61,6 +65,7 @@ public class CategoryRepository {
         }
     }
     public List<Category> listActiveCategories() {
+        EntityManager em = JpaUtil.getEntityManager();
         return em.createQuery(
                         "SELECT c FROM Category c WHERE c.state = true ORDER BY c.name",
                         Category.class)

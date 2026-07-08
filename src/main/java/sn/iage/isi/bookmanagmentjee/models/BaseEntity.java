@@ -29,4 +29,15 @@ public class BaseEntity {
 
     @Column(name = "user_updated", nullable = false, length = 100)
     protected String userUpdated;
+
+    @PrePersist
+    public void prePersist() {
+        this.userCreated = "system";
+        this.userUpdated = "system";
+    }
+
+    @PreUpdate
+    public void preUpdate() {
+        this.userUpdated = "system";
+    }
 }

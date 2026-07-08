@@ -57,6 +57,18 @@
             <version>1.18.42</version>
             <scope>compile</scope>
         </dependency>
+
+        <!-- JSTL 3.x : API + implémentation (Tomcat ne les fournit pas) -->
+        <dependency>
+            <groupId>jakarta.servlet.jsp.jstl</groupId>
+            <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
+            <version>3.0.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.glassfish.web</groupId>
+            <artifactId>jakarta.servlet.jsp.jstl</artifactId>
+            <version>3.0.1</version>
+        </dependency>
     </dependencies>
 
     <build>
