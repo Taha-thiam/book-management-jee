@@ -14,7 +14,7 @@ import java.util.List;
 @ToString(exclude = "books")
 @Builder
 @NamedQuery(name = "Category.findAll", query = "SELECT c FROM Category c ORDER BY c.name ASC")
-public class Category extends BaseEntity{
+public class Category extends BaseEntity {
 
     @Column(nullable = false, length = 100)
     private String name;

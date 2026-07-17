@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.Setter;
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
+import sn.iage.isi.bookmanagmentjee.utils.SessionContext;
 
 import java.time.LocalDateTime;
 
@@ -31,13 +32,14 @@ public class BaseEntity {
     protected String userUpdated;
 
     @PrePersist
-    public void prePersist() {
-        this.userCreated = "system";
-        this.userUpdated = "system";
+    protected void onCreate() {
+        String user = SessionContext.getCurrentUsername();
+        this.userCreated = user;
+        this.userUpdated = user;
     }
 
     @PreUpdate
-    public void preUpdate() {
-        this.userUpdated = "system";
+    protected void onUpdate() {
+        this.userUpdated = SessionContext.getCurrentUsername();
     }
 }
