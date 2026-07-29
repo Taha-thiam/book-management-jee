@@ -21,7 +21,7 @@ import java.util.Set;
 public class AuthFilter implements Filter {
 
     @Override
-    public void doFilter(ServletRequest req, ServletResponse res, FilterChain chain)
+    public void doFilter(ServletRequest req, ServletResponse res, FilterChain chain) // Filter les requests
             throws IOException, ServletException {
 
         HttpServletRequest  request  = (HttpServletRequest)  req;
